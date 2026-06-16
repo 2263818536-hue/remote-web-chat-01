@@ -1,0 +1,16 @@
+{
+  "name": "remote-web-chat",
+  "version": "1.0.0",
+  "description": "A simple remote web chat app with rooms and code message support.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
